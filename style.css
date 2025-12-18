@@ -1,0 +1,23 @@
+.val {
+  display: none;
+}
+.card {
+  width: 100px;
+  height: 100px;
+  background-color: blueviolet;
+}
+.game {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  gap: 10px;
+  justify-content: center;
+}
+
+.card {
+  width: 100px;
+  height: 100px;
+  background-color: blueviolet;
+  color: white;
+  font-size: 32px;
+  cursor: pointer;
+}
